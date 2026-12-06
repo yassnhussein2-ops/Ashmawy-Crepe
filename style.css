@@ -1,0 +1,72 @@
+/* عشماوي كريب - التنسيق */
+/* الألوان: أحمر #961A33 (الأساسي) | أحمر غامق #6E0F23 | ذهبي #F2B84B | كريمي #F4EEE2 | نص #2B1418 */
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Cairo',system-ui,sans-serif}
+a{color:#B3203F}a:hover{color:#7D1228}
+button{font-family:inherit}
+input.cal::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
+
+.c1{background:#FFFFFF;color:#2B1418;font-family:'Cairo',system-ui,sans-serif;width:100%;overflow:hidden}
+.c2{background:#961A33;color:#F4EEE2}
+.c3{max-width:1200px;margin:0 auto;padding:20px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.c4{font-family:'Reem Kufi','Cairo',sans-serif;font-size:30px;color:#F2B84B}
+.c5{display:flex;flex-wrap:wrap;gap:24px;align-items:center}
+.c6{color:#F4EEE2;text-decoration:none;padding:12px 4px}
+.c7{background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:600;padding:12px 24px;border-radius:8px;min-height:20px}
+.c8{max-width:1200px;margin:0 auto;padding:72px 32px 88px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.c9{flex:1 1 420px;min-width:0;display:flex;flex-direction:column;gap:24px}
+.c10{color:#FFD9B0;font-weight:600;font-size:18px}
+.c11{margin:0;font-family:'Lalezar','Cairo',sans-serif;font-size:56px;line-height:1.25;font-weight:400;color:#F2B84B}
+.c12{margin:0;font-size:20px;line-height:1.8;color:#F2D9DD;max-width:520px}
+.c13{display:flex;flex-wrap:wrap;gap:16px}
+.c14{background:#F2B84B;color:#2B1418;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:8px;font-size:18px}
+.c15{border:2px solid #F4EEE2;color:#F4EEE2;text-decoration:none;font-weight:600;padding:12px 28px;border-radius:8px;font-size:18px}
+.c16{flex:1 1 360px;min-width:0;display:flex;justify-content:center}
+.c17{width:100%;max-width:440px;aspect-ratio:1/1;object-fit:cover;border-radius:20px;display:block}
+.c18{background:#FFFFFF}
+.c19{max-width:1200px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:32px}
+.c20{display:flex;flex-direction:column;gap:8px}
+.c21{margin:0;font-size:40px;font-weight:800}
+.c22{margin:0;color:#4A554F;font-size:17px}
+.c23{display:flex;flex-wrap:wrap;gap:12px}
+.c24{display:contents}
+.c25{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.c26{max-width:1200px;margin:0 auto;padding:80px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.c27{border:1px solid #E3DCCB;border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:8px}
+.c28{font-weight:800;font-size:22px}
+.c29{color:#33403A;line-height:1.9}
+.c30{max-width:760px;margin:0 auto;padding:80px 32px;display:flex;flex-direction:column;gap:24px}
+.c31{margin:0;color:#F2D9DD;font-size:17px}
+.c32{background:#7D1228;border-radius:12px;padding:28px;font-size:20px;color:#F2B84B;font-weight:600}
+.c33{display:flex;flex-direction:column;gap:24px}
+.c34{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.c35{display:flex;flex-direction:column;gap:6px}
+.c36{font-weight:600}
+.c37{padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;min-height:20px}
+.c38{padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px}
+.c39{display:flex;gap:8px;align-items:stretch}
+.c40{flex:1;min-width:0;padding:14px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px}
+.c41{position:relative;width:52px;flex:none;border-radius:8px;background:#F2B84B;display:flex;align-items:center;justify-content:center}
+.c42{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0}
+.c43{display:flex;gap:8px}
+.c44{padding:14px 10px;border-radius:8px;border:1px solid #D9A0AB;font-family:inherit;font-size:16px;background:#FFFFFF;color:#2B1418;flex:1;min-width:0}
+.c45{background:#F2B84B;color:#2B1418;border:0;font-weight:600;font-size:18px;padding:16px 32px;border-radius:8px;cursor:pointer;align-self:flex-start}
+.c46{background:#6E0F23;color:#F0C9D0}
+.c47{max-width:1200px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+.c48{font-family:'Reem Kufi','Cairo',sans-serif;font-size:22px;color:#F2B84B}
+
+/* عناصر تتولد من الجافاسكريبت */
+.tab{background:#FFFFFF;color:#2B1418;border:2px solid #C9BFA6;padding:10px 20px;border-radius:999px;font-size:17px;font-weight:600;cursor:pointer;min-height:44px;font-family:inherit}
+.tab.on{background:#961A33;color:#F4EEE2;border-color:#961A33}
+.card{border:1px solid #E3DCCB;border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px;background:#FBF8F1}
+.card-top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.card-names{display:flex;flex-direction:column;gap:2px}
+.card-name{font-size:22px;font-weight:800;line-height:1.4}
+.card-en{color:#4A554F;font-size:15px;direction:ltr;text-align:right}
+.price{background:#961A33;color:#F2B84B;font-weight:800;font-size:20px;padding:6px 14px;border-radius:8px;white-space:nowrap}
+.sizes{display:flex;gap:6px;direction:ltr}
+.size{background:#961A33;border-radius:8px;min-width:56px;padding:6px 8px;display:flex;flex-direction:column;align-items:center;gap:2px}
+.size-k{color:#F4EEE2;font-weight:800;font-size:16px}
+.size-v{color:#F2B84B;font-weight:800;font-size:18px}
+.badge-new{align-self:flex-start;background:#B3203F;color:#FFFFFF;font-weight:600;font-size:14px;padding:2px 12px;border-radius:999px}
+.card-desc{color:#33403A;font-size:16px;line-height:1.8}
