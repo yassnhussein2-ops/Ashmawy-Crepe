@@ -54,7 +54,7 @@ const cats = [
         { name: 'كولا', en: 'Cola', price: 25 },
         { name: 'مياه', en: 'Water', price: 10 } ] }
     ];
-var WHATSAPP = '201151199128'; // رقم واتساب لاستقبال الحجوزات (بالصيغة الدولية بدون +)
+var WHATSAPP = '201002767992'; // رقم واتساب لاستقبال الحجوزات (بالصيغة الدولية بدون +)
 var cur = 0;
 function esc(t){return String(t).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function renderTabs(){
